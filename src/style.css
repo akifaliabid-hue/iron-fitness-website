@@ -1,0 +1,1092 @@
+/* ==========================================
+   IRON FITNESS
+   PROFESSIONAL GYM WEBSITE
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+section{
+    padding:100px 8%;
+}
+
+h1,h2,h3,h4{
+    font-weight:700;
+}
+
+p{
+    color:#d7d7d7;
+    line-height:1.7;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    padding:22px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(15px);
+
+    z-index:999;
+
+    transition:.35s;
+
+}
+
+.navbar h2{
+
+    color:#ff2d2d;
+
+    font-size:34px;
+
+    letter-spacing:2px;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:38px;
+
+    list-style:none;
+
+}
+
+.navbar li{
+
+    cursor:pointer;
+
+    position:relative;
+
+    transition:.3s;
+
+    font-size:17px;
+
+}
+
+.navbar li:hover{
+
+    color:#ff2d2d;
+
+}
+
+.navbar li::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-7px;
+
+    width:0;
+
+    height:2px;
+
+    background:#ff2d2d;
+
+    transition:.3s;
+
+}
+
+.navbar li:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1900&q=80");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+}
+
+.hero h1{
+
+    font-size:92px;
+
+    color:#ff2d2d;
+
+    text-shadow:0 0 25px rgba(255,45,45,.4);
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:24px;
+
+    max-width:750px;
+
+    margin-bottom:35px;
+
+}
+
+.hero button{
+
+    background:linear-gradient(135deg,#ff2d2d,#c00000);
+
+    border:none;
+
+    color:white;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+    box-shadow:0 12px 30px rgba(255,45,45,.4);
+
+}
+
+.hero button:hover{
+
+    transform:translateY(-5px);
+
+    background:white;
+
+    color:#ff2d2d;
+
+}
+
+/* ==========================================
+   ABOUT
+========================================== */
+
+.about{
+
+    background:#111;
+
+    text-align:center;
+
+}
+
+.about h2{
+
+    color:#ff2d2d;
+
+    font-size:45px;
+
+    margin-bottom:30px;
+
+}
+
+.about p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:19px;
+
+}/* ==========================================
+   MEMBERSHIP PLANS
+========================================== */
+
+.plans{
+    text-align:center;
+    background:#050505;
+}
+
+.plans h2{
+    color:#ff2d2d;
+    font-size:45px;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:35px;
+}
+
+.card{
+
+    width:320px;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    background:linear-gradient(145deg,#121212,#1d1d1d);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.4s;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.card:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:0 30px 60px rgba(255,45,45,.25);
+
+    border-color:#ff2d2d;
+
+}
+
+.card h3{
+
+    color:#ff2d2d;
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.card h4{
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+}
+
+.card p{
+
+    margin:12px 0;
+
+}
+
+.featured{
+
+    transform:scale(1.05);
+
+    border:2px solid #ff2d2d;
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:#ff2d2d;
+
+    padding:8px 16px;
+
+    border-radius:40px;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.card button{
+
+    margin-top:25px;
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#ff2d2d,#b70000);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    background:white;
+
+    color:#ff2d2d;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   GALLERY
+========================================== */
+
+.gallery{
+
+    background:#111;
+
+    text-align:center;
+
+}
+
+.gallery h2{
+
+    color:#ff2d2d;
+
+    font-size:45px;
+
+    margin-bottom:50px;
+
+}
+
+.gallery-images{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.gallery-images img{
+
+    width:360px;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.4);
+
+}
+
+.gallery-images img:hover{
+
+    transform:scale(1.06);
+
+    box-shadow:0 20px 40px rgba(255,45,45,.35);
+
+}
+
+/* ==========================================
+   TRAINERS
+========================================== */
+
+.trainers{
+
+    text-align:center;
+
+    background:#050505;
+
+}
+
+.trainers h2{
+
+    color:#ff2d2d;
+
+    font-size:45px;
+
+    margin-bottom:50px;
+
+}
+
+.trainer-cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:35px;
+
+}
+
+.trainer{
+
+    width:320px;
+
+    background:#161616;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+}
+
+.trainer:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.trainer img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:16px;
+
+}
+
+.trainer h3{
+
+    color:#ff2d2d;
+
+    margin-top:20px;
+
+}
+
+/* ==========================================
+   TESTIMONIALS
+========================================== */
+
+.testimonials{
+
+    background:#111;
+
+    text-align:center;
+
+}
+
+.testimonials h2{
+
+    color:#ff2d2d;
+
+    font-size:45px;
+
+    margin-bottom:50px;
+
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.contact{
+
+    text-align:center;
+
+}
+
+.contact h2{
+
+    color:#ff2d2d;
+
+    font-size:45px;
+
+    margin-bottom:30px;
+
+}
+
+.contact p{
+
+    font-size:20px;
+
+    margin:15px 0;
+
+}
+
+.contact button{
+
+    margin-top:30px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#ff2d2d,#b40000);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.contact button:hover{
+
+    background:white;
+
+    color:#ff2d2d;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+
+    background:#0b0b0b;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:#9b9b9b;
+
+}/* ==========================================
+   MEMBERSHIP PAGE
+========================================== */
+
+.membership-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.82)),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1900&q=80");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.membership-page h1{
+
+    color:#ff2d2d;
+
+    font-size:56px;
+
+    margin-bottom:8px;
+
+    text-shadow:0 0 20px rgba(255,45,45,.45);
+
+}
+
+.membership-page h2{
+
+    margin-bottom:30px;
+
+    font-weight:400;
+
+}
+
+.membership-page input,
+.membership-page select{
+
+    width:380px;
+
+    padding:16px;
+
+    margin:8px 0;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    backdrop-filter:blur(12px);
+
+    transition:.3s;
+
+}
+
+.membership-page input::placeholder{
+
+    color:#d5d5d5;
+
+}
+
+.membership-page input:focus,
+.membership-page select:focus{
+
+    border-color:#ff2d2d;
+
+    box-shadow:0 0 20px rgba(255,45,45,.35);
+
+}
+
+.membership-page button{
+
+    width:380px;
+
+    margin-top:18px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#ff2d2d,#b00000);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.membership-page button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(255,45,45,.35);
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:900px){
+
+    .navbar{
+
+    flex-direction:row;
+
+    gap:10px;
+
+    padding:15px 20px;
+
+}
+    .navbar ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    .hero h1{
+
+        font-size:58px;
+
+    }
+
+    .hero p{
+
+        font-size:19px;
+
+        padding:0 20px;
+
+    }
+
+    section{
+
+        padding:70px 25px;
+
+    }
+
+    .cards,
+    .trainer-cards{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .featured{
+
+        transform:none;
+
+    }
+
+    .gallery-images img{
+
+        width:100%;
+
+        height:auto;
+
+    }
+
+    .membership-page input,
+    .membership-page select,
+    .membership-page button{
+
+        width:100%;
+
+        max-width:380px;
+
+    }
+
+    .membership-page h1{
+
+        font-size:42px;
+
+    }
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff2d2d;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff5555;
+
+}
+
+/* ==========================================
+   SIMPLE FADE ANIMATION
+========================================== */
+
+.hero,
+.about,
+.plans,
+.gallery,
+.trainers,
+.testimonials,
+.contact{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}.image-popup{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.85);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+cursor:pointer;
+
+}
+
+
+.image-popup img{
+
+max-width:85%;
+
+max-height:85%;
+
+border-radius:20px;
+
+box-shadow:0 0 40px rgba(255,45,45,.5);
+
+}/* ===============================
+   PLAN FEATURES
+================================ */
+
+.features{
+
+    list-style:none;
+
+    margin:20px 0;
+
+    padding:0;
+
+}
+
+
+.features li{
+
+    margin:12px 0;
+
+    color:#d7d7d7;
+
+    font-size:16px;
+
+}/* ===============================
+   MOBILE RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px){
+
+.navbar ul{
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.hero-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+.hero-buttons button{
+
+    width:90%;
+
+    margin:auto;
+
+}
+}
+
+
+.hero h1{
+
+    font-size:40px;
+
+}
+
+
+.hero h2{
+
+    font-size:28px;
+
+}
+
+
+.hero p{
+
+    font-size:16px;
+
+    padding:0 20px;
+
+}
+
+
+.membership-cards{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+.card{
+
+    width:90%;
+
+}
+
+
+.trainer-cards{
+
+    flex-direction:column;
+
+}
+
+
+.contact{
+
+    padding:40px 20px;
+
+}/* ===============================
+   SCROLL ANIMATION
+================================ */
+
+section{
+
+    animation: fadeUp 0.8s ease;
+
+}
+
+
+@keyframes fadeUp{
+
+from{
+
+    opacity:0;
+
+    transform:translateY(30px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+}/* ===============================
+   PREMIUM BUTTON STYLE
+================================ */
+
+.joinBtn,
+.viewBtn{
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:0.3s ease;
+
+}
+
+
+.joinBtn:hover,
+.viewBtn:hover{
+
+    transform:scale(1.05);
+
+}
+
