@@ -5,9 +5,21 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Iron Fitness | Premium Gym</title>
+    <style>
+      .social { position: fixed; right: 16px; bottom: 16px; display: flex; gap: 10px; z-index: 999; }
+      .social a { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+      .social img { width: 22px; height: 22px; }
+    </style>
   </head>
   <body>
     <div id="app"></div>
+
+    <div class="social">
+      <a style="background:#25D366"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp" /></a>
+      <a style="background:#E4405F"><img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" /></a>
+      <a style="background:#1877F2"><img src="https://cdn.simpleicons.org/facebook/white" alt="Facebook" /></a>
+    </div>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
